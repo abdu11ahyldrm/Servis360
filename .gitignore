@@ -1,0 +1,22 @@
+# Yerel günlükler, derleme çıktıları ve editör ayarları
+*.log
+[Bb]in/
+[Oo]bj/
+.vs/
+TestResults/
+artifacts/
+*.user
+*.suo
+
+# Yerel bağlantı ayarları ve ortam değişkenleri
+.env
+.env.*
+!.env.example
+appsettings.Local.json
+appsettings.*.Local.json
+appsettings.Development.json
+secrets.json
+*.pfx
+*.p12
+*.key
+*.pem
