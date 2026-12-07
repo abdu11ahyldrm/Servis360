@@ -1,0 +1,8 @@
+\set ON_ERROR_STOP on
+\encoding UTF8
+\ir 00-create-database.sql
+\connect servis360
+\ir 01-schema.sql
+\ir 02-demo-data.sql
+\ir 03-queries.sql
+\ir 04-verify.sql

@@ -5,9 +5,9 @@
 - Başlangıç: 5 Aralık 2026
 - Son teslim: 27 Aralık 2026
 - Hedef bitiş: 13 Aralık 2026
-- Mevcut aşama: Modül 3 — PostgreSQL uygulamaları
+- Mevcut aşama: Modül 3 — PostgreSQL geliştirmesi ve geçici örnek testleri tamamlandı
 - Uygulama kodlaması: Henüz başlamadı
-- Servis360 veritabanı: Henüz oluşturulmadı
+- Servis360 veritabanı: Geçici PostgreSQL örneğinde oluşturuldu ve test edildi. Kalıcı Windows servisinde kurulum doğrulaması bekliyor.
 
 ## Tamamlanan görevler
 
@@ -83,6 +83,21 @@
 - PostgreSQL Windows servisi çalışıyor. `pg_isready`, `127.0.0.1:5432` için bağlantı kabul edildiğini doğruladı. Kodlama kontrolünün tamamlandığı kullanıcı beyanıdır. Doğrudan SQL sorgusu yerel kimlik doğrulaması gerektirdi.
 - Trello panosu ile görev kartlarının oluşturulduğu kullanıcı beyanıdır. Pano bağlantısı ve erişim olmadığından görünürlük doğrudan doğrulanamadı.
 - Geliştirme ortamı kapanışı kaydedildi. Kullanıcı Modül 2 ve Modül 3 çalışmalarına geçişi onayladı.
+
+## Modül 2 — Veritabanı tasarımı (7 Aralık 2026)
+
+- [x] Sekiz varlık, alan ve veri tipleri, PK/FK, ilişki çoklukları, 3NF değerlendirmesi ve Mermaid ER diyagramı `docs/database-design.md` dosyasında belgelendi.
+- [x] PROJECT.md ile kabul kontrolü yapıldı. Aynı çalışana ait çakışan aralıklar dışlama kısıtıyla önleniyor. Randevu başına en fazla bir servis kaydı var. İşlem fiyatı satırda saklanıyor ve kısmi tahsilatlar ayrı ödeme satırlarına yazılıyor.
+- [x] Şema yönetimi SQL betiklerine bırakıldı. EF Core mevcut şemaya eşlenecek.
+
+## Modül 3 — PostgreSQL uygulamaları (7 Aralık 2026)
+
+- [x] `database/` altında veritabanı oluşturma, şema, sentetik veri, örnek sorgular ve bütünlük testleri yazıldı. `README.md` kurulum ve yeniden doğrulama komutlarını içeriyor.
+- [x] Ayrı bir PostgreSQL örneğinde `setup.psql` sıfırdan ve çıkış kodu 0 ile tamamlandı. UTF8, sekiz tablo, PK/FK, NOT NULL, UNIQUE, CHECK, CREATE/INSERT/SELECT/UPDATE/DELETE, JOIN ve GROUP BY kontrol edildi.
+- [x] Bağlı randevunun silinmesinin engellendiği, bağsız randevunun silinebildiği, geçmiş fiyatın katalog değişiminde korunduğu ve iki kısmi ödemenin kaydedildiği doğrulandı. Örnek toplamlar 1.550 TL servis, 700 TL tahsilat ve 850 TL bakiye.
+- [x] İki oturumla eşzamanlı çakışma testi geçildi. İkinci işlem ilk işlemin bitmesini bekledi ve çakışan ekleme reddedildi.
+- [ ] Kalıcı Windows servisinde kimlik doğrulamalı kurulum ve test çıktısını doğrula. Sonrasında Modül 4 kapsamında .NET 10 ASP.NET Core MVC iskeleti hazırlanıp derleme ve ilk sayfa testi çalıştırılacak.
+- Trello takibi için Modül 1 ve Modül 2 kartlarına kapanış kanıtları, Modül 3 kartına geçici örnek testleri ve kalıcı kurulum maddesi, Modül 4 kartına MVC iskeleti ve ilk çalıştırma kabulü eklenebilir.
 
 ## Öğrenilen kavramlar
 

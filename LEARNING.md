@@ -14,6 +14,6 @@ Proje ilerledikçe kullanılan teknoloji, ilgili dosya veya modül, kararın ger
 
 ## İleride eklenecek konular
 
-- Modül 2–3. Varlık–ilişki modeli, normalizasyon, anahtarlar, kısıtlar ve SQL betikleri. Örnek çalışma olarak bir randevu modelinde çakışma ve silme senaryoları tasarla.
+- Modül 2–3. `docs/database-design.md` ve `database/` üzerinden 3NF, PK/FK, yarı açık zaman aralıkları ve GiST dışlama kısıtı. Proje sonrası alıştırmada iki oturumlu çakışma testi, kısıt hata kodları ve işlemlerin geri alınması incelenecek.
 - Modül 4–8. MVC, Razor, EF Core, Npgsql, form doğrulama ve tekrar kullanılabilir bileşenler. Örnek çalışma olarak bir formun isteğini Controller'dan veritabanına kadar izle.
 - Modül 9–12. SQL görünümleri, yordamlar, fonksiyonlar, indeksler, roller, veri maskeleme ve entegrasyon testleri. Örnek çalışma olarak bir sorgunun planını ve raporlama rolünün yetkilerini denetle.
