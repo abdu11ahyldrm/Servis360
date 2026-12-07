@@ -5,9 +5,9 @@
 - Başlangıç: 5 Aralık 2026
 - Son teslim: 27 Aralık 2026
 - Hedef bitiş: 13 Aralık 2026
-- Mevcut aşama: Modül 3 — PostgreSQL geliştirmesi ve geçici örnek testleri tamamlandı
-- Uygulama kodlaması: Henüz başlamadı
-- Servis360 veritabanı: Geçici PostgreSQL örneğinde oluşturuldu ve test edildi. Kalıcı Windows servisinde kurulum doğrulaması bekliyor.
+- Mevcut aşama: Modül 4 tamamlandı. Modül 5 bağlantı eşlemeleri ve ilk müşteri/araç CRUD akışları geçici PostgreSQL örneğinde doğrulandı.
+- Uygulama kodlaması: .NET 10 MVC, ortak düzen ve ilk iki yönetim ekranı hazır.
+- Servis360 veritabanı: Kalıcı Windows servisinde kuruldu. Kullanıcının paylaştığı SQL çıktısı UTF8 ve bütünlük testlerinin geçtiğini gösteriyor.
 
 ## Tamamlanan görevler
 
@@ -96,8 +96,17 @@
 - [x] Ayrı bir PostgreSQL örneğinde `setup.psql` sıfırdan ve çıkış kodu 0 ile tamamlandı. UTF8, sekiz tablo, PK/FK, NOT NULL, UNIQUE, CHECK, CREATE/INSERT/SELECT/UPDATE/DELETE, JOIN ve GROUP BY kontrol edildi.
 - [x] Bağlı randevunun silinmesinin engellendiği, bağsız randevunun silinebildiği, geçmiş fiyatın katalog değişiminde korunduğu ve iki kısmi ödemenin kaydedildiği doğrulandı. Örnek toplamlar 1.550 TL servis, 700 TL tahsilat ve 850 TL bakiye.
 - [x] İki oturumla eşzamanlı çakışma testi geçildi. İkinci işlem ilk işlemin bitmesini bekledi ve çakışan ekleme reddedildi.
-- [ ] Kalıcı Windows servisinde kimlik doğrulamalı kurulum ve test çıktısını doğrula. Sonrasında Modül 4 kapsamında .NET 10 ASP.NET Core MVC iskeleti hazırlanıp derleme ve ilk sayfa testi çalıştırılacak.
+- [x] Kalıcı Windows servisi bağlantı kabul etti. Kullanıcının kimlik doğrulamalı `setup.psql` çıktısında veritabanı ve sekiz tablo oluşturuldu, sentetik veri yüklendi ve `04-verify.sql` UTF8 ile bütünlük kontrollerini tamamladı. Örnek sorgular ve test değişiklikleri geri alındı. Modül 3 kapatıldı.
 - Trello takibi için Modül 1 ve Modül 2 kartlarına kapanış kanıtları, Modül 3 kartına geçici örnek testleri ve kalıcı kurulum maddesi, Modül 4 kartına MVC iskeleti ve ilk çalıştırma kabulü eklenebilir.
+
+## Modül 4 ve ilk yönetim ekranları (7 Aralık 2026)
+
+- [x] `src/Servis360.Web` altında .NET 10 MVC projesi oluşturuldu. Razor ortak düzeni, Türkçe navigasyon ve ana sayfa HTTP 200 ile doğrulandı.
+- [x] EF Core/Npgsql ile sekiz varlık mevcut `servis360` şemasına eşlendi. SQL şemayı yönetir. Bağlantı çevre değişkeni veya geliştirme ortamında User Secrets üzerinden alınır.
+- [x] Müşteri ve araç listeleme, detay, ekleme, düzenleme ve silme işlemleri tamamlandı. HtmlHelpers, sunucu tarafı doğrulama, CSRF denetimi, benzersizlik hataları ve ilişki koruması eklendi.
+- [x] `dotnet build` sıfır hata ve uyarıyla tamamlandı. Ayrı PostgreSQL 18 örneğinde SQL kurulum/test betiği, `tests/Servis360.SchemaCheck` ve `tests/Smoke-Crud.ps1` geçti. CRUD testi HTTP 400, 404 ve 409 yanıtlarını da denetledi.
+- [ ] Kalıcı Windows veritabanıyla EF Core bağlantısını salt okunur şema kontrolüyle doğrula. Ardından randevu yönetimi ve kalan akademik isterler yol haritasına göre devam edecek.
+- Trello'da Modül 4 kartı kapatılabilir. Modül 5 ve Modül 7 kartlarına geçen eşleme ve ilk CRUD testleri eklenebilir. Kalıcı bağlantı ve randevu CRUD işleri açık kalır.
 
 ## Öğrenilen kavramlar
 
