@@ -68,6 +68,15 @@ Modül 1 açık maddeler nedeniyle devam ediyor. Modül 2 kullanıcı onayı bek
 - `SHOW server_encoding;` sorgusu kimlik doğrulaması gerektirdi. Etkin kodlama kontrolü açık.
 - Yerel depoda commit ve uzak bağlantı bulunamadı. GitHub ve Trello hesap bağlantıları bu oturumda mevcut değildi. Depo ve pano hazırlığı ile teslim görünürlüğü doğrulanmayı bekliyor.
 
+### GitHub yayını (7 Aralık 2026)
+
+- [x] `origin`, `https://github.com/abdu11ahyldrm/Servis360.git` adresine bağlandı. GitHub API deponun herkese açık olduğunu doğruladı. İlk push öncesi `git ls-remote` dal veya etiket döndürmedi.
+- [x] İlk commit öncesinde çalışma ağacındaki altı yayın adayı incelendi ve hassas bilgi kalıplarıyla eşleşme bulunmadı. Git geçmişinde mevcut commit veya referans yoktu. Commit yazarı ve kaydedicisi için GitHub `noreply` adresi kullanıldı. `.gitignore` kuralları yerel günlükler, .NET çıktıları, geliştirme yapılandırması ve anahtar dosyaları için kontrol edildi.
+- [x] `fa4f693` commit'i `main` dalına gönderildi. Uzak dalın commit kimliği eşleşti ve GitHub API `.gitignore`, `AGENTS.md`, `LEARNING.md`, `PROGRESS.md`, `PROJECT.md` ve `ROADMAP.md` dosyalarını listeledi.
+- .NET SDK `10.0.404` tekrar doğrulandı. Henüz bir .NET proje dosyası olmadığı için uygulama derlemesi veya uygulama testi yapılmadı.
+- [ ] PostgreSQL sunucu kodlamasını kimlik doğrulamalı bir oturumda `SHOW server_encoding;` ile doğrula.
+- [ ] Trello panosunu ve modül kartlarını hazırla. Teslim için pano görünürlüğünü doğrula.
+
 ### Modül 2 hazırlığı
 
 - Tasarım girdisi PROJECT.md dosyasındaki sekiz varlık ve veri bütünlüğü kurallarıdır. Onay sonrası alanlar, veri tipleri, anahtarlar, ilişki çoklukları, 3NF ve ER diyagramı hazırlanacak.
