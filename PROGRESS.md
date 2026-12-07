@@ -4,7 +4,8 @@
 
 - Başlangıç: 5 Aralık 2026
 - Son teslim: 27 Aralık 2026
-- Mevcut aşama: Modül 1 — Geliştirme ortamı (devam ediyor)
+- Hedef bitiş: 13 Aralık 2026
+- Mevcut aşama: Modül 3 — PostgreSQL uygulamaları
 - Uygulama kodlaması: Henüz başlamadı
 - Servis360 veritabanı: Henüz oluşturulmadı
 
@@ -48,7 +49,7 @@
 - [x] `pg_isready`, `127.0.0.1:5432` için `accepting connections` döndürdü. Çıkış kodu `0`.
 - [ ] Etkin sunucu kodlaması: `SHOW server_encoding;` parola gerektirdiği için bu oturumda çalıştırılamadı. `UTF8` sonucu kimlik doğrulamalı oturumda kontrol edilecek.
 
-## Modül 1 kapanış kontrolü (6 Aralık 2026)
+## Modül 1 kapanış kontrolü — ilk durum (6 Aralık 2026)
 
 - [x] PowerShell ile çalışma klasörü, dosyalar, kurulum yolları ve araç sürümleri kontrol edildi. Ayrıntılı eğitim LEARNING.md dosyasına aktarıldı.
 - [x] .NET SDK 10.0.404, VS Code 1.149.0 x64, C# 11.10.7 ve C# Dev Kit 11.12.6 çıktıda görüldü. Kısıtlı oturumda VS Code günlük dizinine yazma izni uyarısı verdi.
@@ -59,7 +60,7 @@
 - [ ] GitHub hesabını bağla. Mevcut Servis360 deposunu kontrol et veya boş herkese açık depo oluştur. Uzak bağlantıyı yapılandır, ilk commit ve push için onay al.
 - [ ] Trello hesabını bağla. Mevcut Servis360 panosunu kontrol et veya panoyu oluştur. `Yapılacak`, `Devam Ediyor` ve `Tamamlandı` listelerine yol haritasındaki modül kartlarını yerleştir ve teslim için görünürlüğü doğrula.
 
-Modül 1 açık maddeler nedeniyle devam ediyor. Modül 2 kullanıcı onayı bekliyor.
+6 Aralık itibarıyla Modül 1 açık maddeleri ve Modül 2 onayı bekleniyordu. Güncel durum için 7 Aralık kapanış kaydına bakın.
 
 ### Modül 1 yeniden kontrolü (7 Aralık 2026)
 
@@ -74,13 +75,14 @@ Modül 1 açık maddeler nedeniyle devam ediyor. Modül 2 kullanıcı onayı bek
 - [x] İlk commit öncesinde çalışma ağacındaki altı yayın adayı incelendi ve hassas bilgi kalıplarıyla eşleşme bulunmadı. Git geçmişinde mevcut commit veya referans yoktu. Commit yazarı ve kaydedicisi için GitHub `noreply` adresi kullanıldı. `.gitignore` kuralları yerel günlükler, .NET çıktıları, geliştirme yapılandırması ve anahtar dosyaları için kontrol edildi.
 - [x] `fa4f693` commit'i `main` dalına gönderildi. Uzak dalın commit kimliği eşleşti ve GitHub API `.gitignore`, `AGENTS.md`, `LEARNING.md`, `PROGRESS.md`, `PROJECT.md` ve `ROADMAP.md` dosyalarını listeledi.
 - .NET SDK `10.0.404` tekrar doğrulandı. Henüz bir .NET proje dosyası olmadığı için uygulama derlemesi veya uygulama testi yapılmadı.
-- [ ] PostgreSQL sunucu kodlamasını kimlik doğrulamalı bir oturumda `SHOW server_encoding;` ile doğrula.
-- [ ] Trello panosunu ve modül kartlarını hazırla. Teslim için pano görünürlüğünü doğrula.
+- [x] Kullanıcı, PostgreSQL kodlama kontrolünü ve Trello panosu ile görev kartlarının oluşturulduğunu bildirdi.
 
-### Modül 2 hazırlığı
+### Modül 1 kapanışı (7 Aralık 2026)
 
-- Tasarım girdisi PROJECT.md dosyasındaki sekiz varlık ve veri bütünlüğü kurallarıdır. Onay sonrası alanlar, veri tipleri, anahtarlar, ilişki çoklukları, 3NF ve ER diyagramı hazırlanacak.
-- Kritik tasarım konuları çalışan randevularının çakışması, servis kaydı bulunan randevunun silinmesinin engellenmesi, geçmiş birim fiyatının korunması ve kısmi ödemedir. Randevu ile servis kaydı arasındaki çokluk, çakışma hesabına katılan randevu durumları, para hassasiyeti ve zaman alanlarının türü tasarım sırasında netleştirilecek.
+- Yerel `main` ile GitHub `main` başlangıç commit'i `2888332` eşleşti.
+- PostgreSQL Windows servisi çalışıyor. `pg_isready`, `127.0.0.1:5432` için bağlantı kabul edildiğini doğruladı. Kodlama kontrolünün tamamlandığı kullanıcı beyanıdır. Doğrudan SQL sorgusu yerel kimlik doğrulaması gerektirdi.
+- Trello panosu ile görev kartlarının oluşturulduğu kullanıcı beyanıdır. Pano bağlantısı ve erişim olmadığından görünürlük doğrudan doğrulanamadı.
+- Geliştirme ortamı kapanışı kaydedildi. Kullanıcı Modül 2 ve Modül 3 çalışmalarına geçişi onayladı.
 
 ## Öğrenilen kavramlar
 

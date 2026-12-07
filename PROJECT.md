@@ -6,6 +6,7 @@
 - Proje türü: Veritabanı destekli web uygulaması
 - Dersler: Veritabanı Yönetim Sistemleri ve İleri Web Programlama
 - Son teslim: 27 Aralık 2026, 23.59
+- Hedef bitiş: 13 Aralık 2026
 - Geliştirme yöntemi: Modüler, eğitim odaklı ve aşamalı geliştirme
 
 ## 2. Projenin amacı

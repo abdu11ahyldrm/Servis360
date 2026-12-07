@@ -3,6 +3,8 @@
 ## Son teslim
 27 Aralık 2026 — 23.59
 
+Hedef bitiş 13 Aralık 2026. Aşağıdaki tarihler hızlandırılmış çalışma takvimidir.
+
 ## MODÜL 0 — Proje hazırlığı
 - VS Code kurulumu
 - Codex kurulumu ve hesap bağlantısı
@@ -21,7 +23,7 @@
 - Git kurulumu
 - GitHub ve Trello hazırlığı
 
-## MODÜL 2 — Veritabanı tasarımı (7–8 Aralık)
+## MODÜL 2 — Veritabanı tasarımı (7 Aralık)
 - Varlıkların belirlenmesi
 - Veri tipleri
 - Primary Key ve Foreign Key
@@ -30,7 +32,7 @@
 - ER diyagramı
 - Veri bütünlüğü kuralları
 
-## MODÜL 3 — PostgreSQL uygulamaları (9–10 Aralık)
+## MODÜL 3 — PostgreSQL uygulamaları (7 Aralık)
 - Veritabanı oluşturma
 - Sekiz temel tabloyu oluşturma
 - Constraint tanımlama
@@ -38,7 +40,7 @@
 - SELECT, INSERT, UPDATE ve DELETE
 - JOIN sorguları
 
-## MODÜL 4 — ASP.NET Core MVC temelleri (11–12 Aralık)
+## MODÜL 4 — ASP.NET Core MVC temelleri (8 Aralık)
 - C# temelleri
 - ASP.NET Core MVC projesi oluşturma
 - Proje klasör yapısını öğrenme
@@ -46,7 +48,7 @@
 - Routing ve Action metotları
 - İlk web sayfasını çalıştırma
 
-## MODÜL 5 — Veritabanı bağlantısı (13 Aralık)
+## MODÜL 5 — Veritabanı bağlantısı (8 Aralık)
 - Entity Framework Core
 - Npgsql
 - DbContext ve DbSet
@@ -54,7 +56,7 @@
 - Veritabanı ve C# model eşlemesi
 - Gerçek verileri web uygulamasında görüntüleme
 
-## MODÜL 6 — Razor ve arayüz (14–15 Aralık)
+## MODÜL 6 — Razor ve arayüz (9 Aralık)
 - Razor söz dizimi
 - Dinamik tablolar ve listeler
 - Shared Layout
@@ -62,7 +64,7 @@
 - Bootstrap
 - Responsive yönetim paneli
 
-## MODÜL 7 — Formlar ve CRUD (16–18 Aralık)
+## MODÜL 7 — Formlar ve CRUD (9 Aralık)
 - HTTP GET ve POST
 - HtmlHelpers
 - Model Binding
@@ -73,20 +75,20 @@
 - İlişkili kayıtların korunması
 - Canlı veritabanı testleri
 
-## MODÜL 8 — Web bileşenleri (19 Aralık)
+## MODÜL 8 — Web bileşenleri (10 Aralık)
 - ViewComponent
 - PartialView
 - Bileşenlerin farklı sayfalarda kullanılması
 - Ortak arayüz bileşenleri
 
-## MODÜL 9 — İleri veritabanı programlama (20–21 Aralık)
+## MODÜL 9 — İleri veritabanı programlama (10 Aralık)
 - En az 5 SQL View
 - En az 2 Stored Procedure
 - En az 2 kullanıcı tanımlı Function
 - Servis ve ödeme işlemleri
 - Raporlama sorguları
 
-## MODÜL 10 — Performans ve güvenlik (22 Aralık)
+## MODÜL 10 — Performans ve güvenlik (11 Aralık)
 - Index
 - EXPLAIN ANALYZE
 - Sorgu performansı karşılaştırması
@@ -95,7 +97,7 @@
 - Veri maskeleme
 - Yetkilendirme testleri
 
-## MODÜL 11 — Entegrasyon ve test (23–24 Aralık)
+## MODÜL 11 — Entegrasyon ve test (12 Aralık)
 - Eksik ekranların tamamlanması
 - Servis, personel ve ödeme yönetimi
 - Raporlama ekranları
@@ -104,7 +106,7 @@
 - Uçtan uca test
 - Akademik isterlerin doğrulanması
 
-## MODÜL 12 — Sunum ve teslim (25–27 Aralık)
+## MODÜL 12 — Sunum ve teslim hazırlığı (13 Aralık)
 - README dokümantasyonu
 - GitHub reposunun kontrolü
 - Trello görevlerinin güncellenmesi

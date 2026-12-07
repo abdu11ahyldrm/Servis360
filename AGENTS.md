@@ -2,8 +2,8 @@
 
 ## Teslim önceliği
 
-- Birinci öncelik, 27 Aralık 2026 saat 23.59'a kadar akademik isterleri karşılayan, çalışan, test edilmiş ve profesyonel bir proje teslim etmektir.
-- PROJECT.md kapsamını ve ROADMAP.md modül sırasını koru. Zorunlu isterleri önce tamamla. Modül 1 sonunda dur ve Modül 2 için kullanıcı onayını bekle.
+- Birinci öncelik, 13 Aralık 2026 hedef bitiş tarihine kadar akademik isterleri karşılayan, çalışan, test edilmiş ve profesyonel bir proje hazırlamaktır.
+- PROJECT.md kapsamını ve ROADMAP.md modül sırasını koru. Zorunlu isterleri önce tamamla. Hızlandırılmış çalışma kapsamında Modül 1–3 onaylandı.
 - Teknoloji ve araçları ilgili modül gerektirdiğinde kullan. Uzun teori ve uygulamalı eğitimleri proje sonrasına bırak ve LEARNING.md dosyasında biriktir.
 
 ## Geliştirme
