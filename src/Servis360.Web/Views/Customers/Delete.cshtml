@@ -1,0 +1,18 @@
+@model Customer
+@{
+    ViewData["Title"] = "Müşteri sil";
+    var name = Model.FirstName + " " + Model.LastName;
+}
+<h1>@ViewData["Title"]</h1>
+<div class="record">
+    <p><strong>@name</strong> kaydını kalıcı olarak silmek istiyor musunuz?</p>
+    <p>Araç kaydı olan müşteriler silinemez.</p>
+    @using (Html.BeginForm("Delete", "Customers", new { id = Model.Id }, FormMethod.Post, true, new { }))
+    {
+        @Html.ValidationSummary(true)
+        <div class="actions">
+            <button class="button danger" type="submit">Silmeyi onayla</button>
+            <a class="button secondary" asp-action="Details" asp-route-id="@Model.Id">Vazgeç</a>
+        </div>
+    }
+</div>

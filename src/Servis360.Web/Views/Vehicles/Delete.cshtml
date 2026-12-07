@@ -1,0 +1,18 @@
+@model Vehicle
+@{
+    ViewData["Title"] = "Araç sil";
+    var name = Model.LicensePlate;
+}
+<h1>@ViewData["Title"]</h1>
+<div class="record">
+    <p><strong>@name</strong> kaydını kalıcı olarak silmek istiyor musunuz?</p>
+    <p>Randevu kaydı olan araçlar silinemez.</p>
+    @using (Html.BeginForm("Delete", "Vehicles", new { id = Model.Id }, FormMethod.Post, true, new { }))
+    {
+        @Html.ValidationSummary(true)
+        <div class="actions">
+            <button class="button danger" type="submit">Silmeyi onayla</button>
+            <a class="button secondary" asp-action="Details" asp-route-id="@Model.Id">Vazgeç</a>
+        </div>
+    }
+</div>

@@ -1,0 +1,42 @@
+@model VehicleForm
+@{
+    var id = ViewData["Id"] as long?;
+    var action = id.HasValue ? "Edit" : "Create";
+    ViewData["Title"] = id.HasValue ? "Araç düzenle" : "Araç ekle";
+}
+<h1>@ViewData["Title"]</h1>
+<div class="record">
+    @using (Html.BeginForm(action, "Vehicles", new { id }, FormMethod.Post, true, new { }))
+    {
+        @Html.ValidationSummary(true)
+        <div class="field">
+            @Html.LabelFor(m => m.CustomerId)
+            @Html.DropDownListFor(m => m.CustomerId, (Microsoft.AspNetCore.Mvc.Rendering.SelectList)ViewData["Owners"]!, "Müşteri seçin", new { required = "required" })
+            @Html.ValidationMessageFor(m => m.CustomerId)
+        </div>
+        <div class="field">
+            @Html.LabelFor(m => m.LicensePlate)
+            @Html.TextBoxFor(m => m.LicensePlate, new { required = "required", maxlength = "15" })
+            @Html.ValidationMessageFor(m => m.LicensePlate)
+        </div>
+        <div class="field">
+            @Html.LabelFor(m => m.Make)
+            @Html.TextBoxFor(m => m.Make, new { required = "required", maxlength = "100" })
+            @Html.ValidationMessageFor(m => m.Make)
+        </div>
+        <div class="field">
+            @Html.LabelFor(m => m.Model)
+            @Html.TextBoxFor(m => m.Model, new { required = "required", maxlength = "100" })
+            @Html.ValidationMessageFor(m => m.Model)
+        </div>
+        <div class="field">
+            @Html.LabelFor(m => m.ModelYear)
+            @Html.TextBoxFor(m => m.ModelYear, new { type = "number", min = "1886", max = "9999", required = "required" })
+            @Html.ValidationMessageFor(m => m.ModelYear)
+        </div>
+        <div class="actions">
+            <button class="button" type="submit">Kaydet</button>
+            <a class="button secondary" asp-action="Index">Vazgeç</a>
+        </div>
+    }
+</div>

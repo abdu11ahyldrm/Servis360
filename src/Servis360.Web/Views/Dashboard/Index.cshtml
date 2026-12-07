@@ -1,0 +1,24 @@
+@model bool
+@{
+    ViewData["Title"] = "Genel bakış";
+}
+<header class="intro">
+    <h1>Servis yönetimi</h1>
+    <p>Müşterileri ve servise kayıtlı araçları tek yerden yönetin.</p>
+</header>
+@if (!Model)
+{
+    <p class="notice">Yönetim ekranlarını kullanmak için PostgreSQL bağlantısını yapılandırın.</p>
+}
+<div class="cards">
+    <a class="card" asp-controller="Customers" asp-action="Index">
+        <h2>Müşteriler</h2>
+        <p>İletişim bilgilerini ve müşteriye bağlı araçları görüntüleyin.</p>
+        <span>Müşteri listesi →</span>
+    </a>
+    <a class="card" asp-controller="Vehicles" asp-action="Index">
+        <h2>Araçlar</h2>
+        <p>Plaka, model ve araç sahibi bilgilerini yönetin.</p>
+        <span>Araç listesi →</span>
+    </a>
+</div>

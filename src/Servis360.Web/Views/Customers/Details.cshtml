@@ -1,0 +1,33 @@
+@model Customer
+@{
+    ViewData["Title"] = Model.FirstName + " " + Model.LastName;
+}
+<header class="toolbar">
+    <h1>@ViewData["Title"]</h1>
+    <div class="actions">
+        <a class="button" asp-action="Edit" asp-route-id="@Model.Id">Düzenle</a>
+        <a class="button danger" asp-action="Delete" asp-route-id="@Model.Id">Sil</a>
+    </div>
+</header>
+<div class="record">
+    <dl>
+        <dt>E-posta</dt>
+        <dd>@(Model.Email ?? "—")</dd>
+        <dt>Telefon</dt>
+        <dd>@(Model.Phone ?? "—")</dd>
+    </dl>
+    <h2>Araçlar</h2>
+    @if (Model.Vehicles.Count == 0)
+    {
+        <p>Bu müşteriye bağlı araç yok.</p>
+    }
+    else
+    {
+        <ul>
+        @foreach (var vehicle in Model.Vehicles.OrderBy(x => x.LicensePlate))
+        {
+            <li><a asp-controller="Vehicles" asp-action="Details" asp-route-id="@vehicle.Id">@vehicle.LicensePlate</a> · @vehicle.Make @vehicle.Model</li>
+        }
+        </ul>
+    }
+</div>

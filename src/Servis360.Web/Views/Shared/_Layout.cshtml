@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="tr">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>@ViewData["Title"] · Servis360</title>
+    <link rel="stylesheet" href="~/css/site.css" asp-append-version="true" />
+</head>
+<body>
+    <a class="skip" href="#content">İçeriğe geç</a>
+    <div class="shell">
+        <aside>
+            <a class="brand" asp-controller="Dashboard" asp-action="Index">Servis<span>360</span></a>
+            <nav aria-label="Ana menü">
+                <a class="@(ViewContext.RouteData.Values["controller"] as string == "Dashboard" ? "active" : "")" asp-controller="Dashboard" asp-action="Index">Genel bakış</a>
+                <a class="@(ViewContext.RouteData.Values["controller"] as string == "Customers" ? "active" : "")" asp-controller="Customers" asp-action="Index">Müşteriler</a>
+                <a class="@(ViewContext.RouteData.Values["controller"] as string == "Vehicles" ? "active" : "")" asp-controller="Vehicles" asp-action="Index">Araçlar</a>
+            </nav>
+        </aside>
+        <main id="content">
+            @if (TempData["Success"] is string message)
+            {
+                <div class="notice" role="status">@message</div>
+            }
+            @RenderBody()
+        </main>
+    </div>
+</body>
+</html>

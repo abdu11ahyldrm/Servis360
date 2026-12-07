@@ -1,0 +1,40 @@
+@model IReadOnlyList<Vehicle>
+@{
+    ViewData["Title"] = "Araçlar";
+}
+<header class="toolbar">
+    <h1>@ViewData["Title"]</h1>
+    <a class="button" asp-action="Create">Araç ekle</a>
+</header>
+@if (Model.Count == 0)
+{
+    <p>Henüz araç kaydı yok.</p>
+}
+else
+{
+    <div class="table-wrap">
+        <table>
+            <thead>
+                <tr>
+                    <th scope="col">Plaka</th>
+                    <th scope="col">Marka ve model</th>
+                    <th scope="col">Yıl</th>
+                    <th scope="col">Araç sahibi</th>
+                    <th scope="col">İşlemler</th>
+                </tr>
+            </thead>
+            <tbody>
+            @foreach (var item in Model)
+            {
+                <tr>
+                    <td><a asp-action="Details" asp-route-id="@item.Id">@item.LicensePlate</a></td>
+                    <td>@item.Make @item.Model</td>
+                    <td>@item.ModelYear</td>
+                    <td><a asp-controller="Customers" asp-action="Details" asp-route-id="@item.CustomerId">@item.Customer.FirstName @item.Customer.LastName</a></td>
+                    <td><a asp-action="Edit" asp-route-id="@item.Id">Düzenle</a></td>
+                </tr>
+            }
+            </tbody>
+        </table>
+    </div>
+}

@@ -1,0 +1,37 @@
+@model CustomerForm
+@{
+    var id = ViewData["Id"] as long?;
+    var action = id.HasValue ? "Edit" : "Create";
+    ViewData["Title"] = id.HasValue ? "Müşteri düzenle" : "Müşteri ekle";
+}
+<h1>@ViewData["Title"]</h1>
+<div class="record">
+    @using (Html.BeginForm(action, "Customers", new { id }, FormMethod.Post, true, new { }))
+    {
+        @Html.ValidationSummary(true)
+        <div class="field">
+            @Html.LabelFor(m => m.FirstName)
+            @Html.TextBoxFor(m => m.FirstName, new { required = "required", maxlength = "100" })
+            @Html.ValidationMessageFor(m => m.FirstName)
+        </div>
+        <div class="field">
+            @Html.LabelFor(m => m.LastName)
+            @Html.TextBoxFor(m => m.LastName, new { required = "required", maxlength = "100" })
+            @Html.ValidationMessageFor(m => m.LastName)
+        </div>
+        <div class="field">
+            @Html.LabelFor(m => m.Email)
+            @Html.TextBoxFor(m => m.Email, new { type = "email", maxlength = "254" })
+            @Html.ValidationMessageFor(m => m.Email)
+        </div>
+        <div class="field">
+            @Html.LabelFor(m => m.Phone)
+            @Html.TextBoxFor(m => m.Phone, new { type = "tel", maxlength = "30" })
+            @Html.ValidationMessageFor(m => m.Phone)
+        </div>
+        <div class="actions">
+            <button class="button" type="submit">Kaydet</button>
+            <a class="button secondary" asp-action="Index">Vazgeç</a>
+        </div>
+    }
+</div>
